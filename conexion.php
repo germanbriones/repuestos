@@ -7,7 +7,7 @@ $port = "5432";
 
 try {
     $dsn = "pgsql:host=$host;port=$port;dbname=$db;sslmode=require";
-    $pdo = new PDO($dsn, $user, $pass, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]);
+    $conexion = new PDO($dsn, $user, $pass, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]);
     echo "¡Conexión exitosa a Neon!";
 } catch (\PDOException $e) {
     echo "Error de conexión: " . $e->getMessage();
